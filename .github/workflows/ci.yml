@@ -101,3 +101,16 @@ jobs:
           uv run harpy verify --manifest smoke-run/manifest.json
           uv run harpy verify --manifest smoke-results/manifest.json
 
+
+  langgraph:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.13.5"
+          python-version: "3.11"
+      - run: uv sync --locked --extra dev --extra langgraph
+      - run: uv run --locked --extra dev --extra langgraph pytest -q tests/test_langgraph_adapter.py tests/test_langgraph_demo.py
+      - run: uv run --locked --extra langgraph python examples/langgraph_demo.py --out langgraph-demo
+      - run: uv run --locked harpy verify --manifest langgraph-demo/manifest.json

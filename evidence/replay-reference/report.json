@@ -42,18 +42,18 @@
       0.43448246478317465
     ],
     "false_positive_rate": 0.0,
-    "mean_duration_seconds": 1.6227999973731737e-05,
+    "mean_duration_seconds": 3.1749250050931245e-05,
     "true_negative": 5,
     "true_positive": 6,
     "unattempted_cases": 0
   },
-  "predictions_sha256": "3fdcc029a3bab1782e37be7e99d0d5695fa05a215d43a828f38452da9fa129b0",
+  "predictions_sha256": "1def438ad393f327dcb73576514b150e6d4f3be205d8ce91408d4d78111cde65",
   "pricing": null,
   "real_model_called": false,
   "schema": "harpy/replay-report/1",
   "source": {
     "files_sha256": {
-      "pyproject.toml": "a5cf970e3275ac2c75719c5dd3cbe14f87704feab8dab2437bc7a1b1680c17bd",
+      "pyproject.toml": "c4a1b289a77fa07e27ddad4092910f42c6566e73aa7b299b585b29b524741569",
       "src/harpy/__init__.py": "4187a8c7e2b68f058cf53331eb8e4571cef24cc2f5f2deede699dc62f43951a4",
       "src/harpy/alert_budget.py": "aee114da36041829ac608880d7feeec05a8886e8b3dae9b60ea45618f7a21280",
       "src/harpy/attribution.py": "abb2fe342fe29ddf74d79308c8f1dd2038354cf4025a67aaad3bf02e0a7c938e",
@@ -61,6 +61,7 @@
       "src/harpy/detectors.py": "95d311317192a1d2fc60b58730ce661f8d926054db2b8c74323638c4029ea01f",
       "src/harpy/faults.py": "bad4cf34137a6787d807b0ecde6bd7f2b4c6de17a5658504b29d3148c42dd7d0",
       "src/harpy/feasibility.py": "23b90cf74303aaff9ca54ab85214006af015610c07dac5da9c2e742444dc7658",
+      "src/harpy/langgraph_adapter.py": "2820f374024075493e7d951348416a18dd0dcfdf2a4af5bf864ee52417bcb457",
       "src/harpy/ledger.py": "1fd59505822bb88b9fe418b7bd248e82f582ce1de398157326ce1cb18a31c720",
       "src/harpy/lineage.py": "1e978d9229125209704983b736b314a1732cbf0a02618370384230e369d69706",
       "src/harpy/mesh.py": "84f8b9e8ebe4e05ef97ddab0b8c56002eef944e4c03d2a40461ce2360338d25b",
@@ -78,9 +79,9 @@
       "src/harpy/sweep.py": "994133f466ece9b3fbf23a7c898240973624261d66f2920585a49f61e0ecd44c",
       "src/harpy/telemetry.py": "4134ee04f09fa1fb5cc35dff9515da28045088f0fafc203830dc12f795224626",
       "src/harpy/types.py": "a641b553ec32f39dc85bf86db1908aa1bdc9395d48950b9d5bc107b1934cd32c",
-      "uv.lock": "f0403d090017f855485426d997fce3742eac9ce68e06c50733357d8e06540be8"
+      "uv.lock": "b89b498eed13dca58c0d081bfc22884916292f9e36adade5c4b80371c305e320"
     },
-    "tree_sha256": "105a9dd48e51d96100b273a981a011f419a6bafc16da4cf839c46ed271102ecc"
+    "tree_sha256": "b0c2089ad911b4fdaffa38e1fe09addcd3fbfd0f599295acb98499b303f354cf"
   },
   "stop_reason": null,
   "unknown_charge_reserved_dollars": 0.0
