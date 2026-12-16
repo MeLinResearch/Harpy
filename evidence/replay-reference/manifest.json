@@ -2,13 +2,13 @@
   "artifacts": [
     {
       "path": "predictions.jsonl",
-      "sha256": "3fdcc029a3bab1782e37be7e99d0d5695fa05a215d43a828f38452da9fa129b0",
-      "size_bytes": 4539
+      "sha256": "1def438ad393f327dcb73576514b150e6d4f3be205d8ce91408d4d78111cde65",
+      "size_bytes": 4534
     },
     {
       "path": "report.json",
-      "sha256": "0db958e3c5aea5fb253710da4a4d509d2dca4ee05f30376cb0b20f5c14ef9c35",
-      "size_bytes": 4701
+      "sha256": "0d07af2375c91706a91ec7ddb508707d6590d7e2ca8d3b04cd412ded03a46884",
+      "size_bytes": 4809
     }
   ],
   "schema": "harpy/artifact-manifest/1"
